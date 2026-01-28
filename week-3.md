@@ -1,0 +1,1 @@
+I am finding it hard to document my progress as I am learning so much so fast 
