@@ -11,3 +11,6 @@ I ran the commands in the terminal:
 risserlin/bcb420-base-image:winter2024-arm64`   
 I ran into an error as I needed to add a \ to the end of each line    
 then I was able to download it smoothly, I ran the image by pressing the play button and accessed r studio by localhost :8787 
+
+# week 3
+I am finding it hard to document my progress as I am learning so much so fast 
