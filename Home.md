@@ -14,3 +14,4 @@ then I was able to download it smoothly, I ran the image by pressing the play bu
 
 # week 3
 I am finding it hard to document my progress as I am learning so much so fast 
+here is a link to my GeometaDB tutorial exercises:
