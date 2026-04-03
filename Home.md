@@ -17,3 +17,7 @@ I am finding it hard to document my progress as I am learning so much so fast
 here is a link to my GeometaDB tutorial exercises: https://github.com/bcb420-2026/Mary_Lopez/blob/main/in_class_exercises/using_geometadb/06-exercises.Rmd.   
 here I was able to render it 
 http://localhost:8787/files/projects/in_class_exercises/using_geometadb/docs/exercises-inspect-specific-geo-series.html
+
+Don’t forget
+ bookdown::render_book(".")
+
