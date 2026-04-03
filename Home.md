@@ -200,17 +200,43 @@ http://localhost:8787/files/projects/in_class_exercises/using_geometadb/docs/exe
 Don’t forget
  bookdown::render_book(".")
 
+Here was my first attempt to query the geoseries all together   
+
+
+gse_ids <- c("GSE201427","GSE166530","GSE162183","GSE186458")
+
+gse_ids_sql <- paste(sprintf("'%s'", gse_ids), collapse = ",")
+
+sql_platform <- paste(
+  "SELECT DISTINCT gse.gse, gse.title, gse.type, gpl.gpl, gpl.title, gpl.technology, gpl.organism",
+  "FROM gse",
+  "JOIN gse_gpl ON gse_gpl.gse = gse.gse",
+  "JOIN gpl ON gse_gpl.gpl = gpl.gpl",
+  "WHERE gse.gse IN (", gse_ids_sql, ")"
+)
+
+platform_meta <- dbGetQuery(con, sql_platform)
+platform_meta
+
+
+
 notes on the papers:  
 From Bench to Bytes
 this paper takes you through the entire rna seq workflow and explains what can go wrong at each step. I now understand why raw counts cannot be compared directly.
 I learned why preprocessing and normalization requires careful decision making and why tools like DESeq2 or edgeR are necessary instead of simpler methods like TPM.
 
 
-
 RNA sequencing: the teenage years
 the most important part of an RNA seq pipeline is differential gene expression.  
 short reads dominate because they’re cheap and high-throughput, but they struggle with resolving transcript isoforms, while long reads can capture full transcripts but are still limited by cost and error rates.   
 replication is more important than sequencing depth for statistical power.
+
+
+here are some important things I heard in class regarding the assignment:   
+You need a table of contents
+Headers and subheads, figures need captions
+Code must run
+Hide unnecessary stuff
 
 
 
