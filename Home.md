@@ -73,7 +73,7 @@ mean–variance: variance increases with expression level and edgeR explicitly m
 edgeR uses empirical Bayes methods to “borrow strength” across genes, which is why it can still work well even with very few replicates - good because my paper has few replicates- 3 replicates per condition  
 quasi-likelihood methods improve accuracy and false discovery rate control, especially for small counts.
 
-# week5
+# week 5
 
 here are the exercises: https://github.com/bcb420-2026/Mary_Lopez/blob/main/in_class_exercises/normalization/06-exercises.Rmd
 
@@ -87,6 +87,11 @@ ORA focuses on a thresholded list of differentially expressed genes, while GSEA 
 
 
 # week 6 
+
+since submitting assignment one I know understand how one can host an html file with git hub pages if they put the file in the docs repository. however I am having trouble knitting the in class exercises because they depend on one another. I only changed one file the last rmd file for each exercise so that is what I have linked so you can see my answers in the code.
+
+
+
 Home work assignment 
 Running profiler
 
@@ -125,6 +130,14 @@ Given the gene enrichment results the top terms in the GO:BP and REAC sources we
 TFEC is only related to positive regulation of biological process
 
 
+# week 8
 
+Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles.   
+I really appreciate looking at the original pair that gsea was published in, it feels like I get to look at history and understand the technology right from the source. This paper made GSEA click for me conceptually it’s basically a way to stop focusing on individual genes and instead look at whether whole pathways are consistently shifting in expression. Instead of picking a cutoff and only analyzing “significant” genes, GSEA uses the entire ranked gene list and checks whether genes from a pathway tend to cluster at the top or bottom. The method works by walking down the ranked list and calculating an enrichment score which peaks when many genes from a pathway appear together near one end. it normalizes scores (NES) and controls false discovery rate.
 
+# week 9
+Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap.    
+
+This paper showed me practically what significant results can be drawn from RNAseq analysis. this is basically a guide for what we are supposed to do for out upcoming assignment and it gave me a new appreciation for transcriptomic data to be honest when I was first interested in the concept of bioinformatics I was not really interested in using r to analyze genetic data. I appreciate how much ive learned through out this course and I know understand how genetic data applies to a myriad of problems and it can make clear conclusions on pathways of biological processes and mechanisms of disease.
+After running something like RNA-seq, you end up with a huge gene list that’s hard to interpret, and pathway enrichment analysis compresses that into meaningful biological processes. This paper clearly explains the difference between analyzing a filtered gene list with tools like g:Profiler versus a ranked list with GSEA. I was really confused about cytoscape, what it does and how to use it. the article shows how enriched pathways are turned into a network where nodes are pathways and edges represent shared genes, which helps group redundant pathways into bigger biological themes.
 
