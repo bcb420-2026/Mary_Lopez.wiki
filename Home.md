@@ -170,8 +170,8 @@ Self evaluation: Matrixes are always indexed row first then columns then the sub
 
 ### Chapter 8
 
-**Task 16 **
-Operations in data frames have been explored ~~link~~
+**Task 16**
+Operations in data frames have been explored ~~link~~   
 **Task 17** 
 rownames(plasmidData) <- plasmidData[ , 1]  
 
