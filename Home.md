@@ -20,6 +20,173 @@ I realize now that my pipeline needs to be executable completely  without manual
 
 Workflow Managers in Bioinformatics. 
  I realize bioinformatics requires designing full pipelines not just isolated scripts and chunks of code. Workflow managers solve issues I’ve already experienced like conflicts with dependencies and code failing when rerunning. the idea of data Provence is interesting because in the past I have had files that I wanted to analyze deeper: like I misplaced a file and needed to know where it might have previously been stored or I needed to know meta data on a file that I couldn't find after I moved it from one hard drive to another. I will look more into how I can track this information.
+# week 2
+
+In week 2 I worked through the unit 2 r basics for general course prep. Through out these notes I have written that I will attach the journal as an r notebook so you can follow along and see my progress however I currently cannot find the rmd file. I guess I did not use best practice in backing up my files. This will be a learning moment for me. I think it would have happened at some point I had the file open on my desktop and we had a few power outages in the month of January that would have caused my desktop to restart.
+
+
+Interesting 
+https://cran.r-project.org/web/views/MedicalImaging.html
+
+Chapter 2
+
+“Metasyntactic variables” 
+When I use notation like <Year> in instructions, you type the year, the whole year and nothing but the year (e.g the four digits 2017). You never type the angle brackets!
+
+^haha I have wondered that before
+
+
+Task 1
+Task 2 
+I have already installed r and r studio I just updated r studio
+Task 3
+Just installed docker learning about the tool 
+
+Task 4
+Trying a docker notebook 
+docker run -e PASSWORD=changeit --rm \
+  -v /Users/marylopez/desktop/BCB420:/home/rstudio/projects \
+  -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2024
+
+
+I used  -v /Users/marylopez/desktop/BCB420:/home/rstudio/projects \ to map anything saved in home/rstudio/projects to my course folder on my desktop
+
+*note to save to home/rstudio/projects instead of just home/rstudio/ which is the default
+
+Task 5
+Rnotebook linked here
+
+
+Note * The function requireNamespace() is useful because it does not produce an error when a package has not been installed. It simply returns TRUE if successful or FALSE if not. Therefore one can use the following code idiom in R scripts to avoid downloading the package every time the script is called.  
+Why not just use: install.packages(“seqinr”)
+Answer: This code idiom is useful in scripts, to ensure a package is installed before we try to use its functions. If we would simply use install.packages(“seqinr”), the package would be downloaded from CRAN every time the script is run. That would make our script slow, and require available internet access for the script to run.
+
+
+
+Chapter 3
+
+
+Task 6 
+Basic setup project 
+
+use the left and right arrow keys to edit the expression and enter the correct parentheses ??
+
+
+Open Tools > Modify Keyboard Shortcuts...
+#     Type  tab  into the Filter box.
+#     Find "Open Next Tab" and "Open Previous Tab".
+#     Click on the current key combination to edit it.
+#     Press the same keycode that works for Chrome on your computer.
+#     Click apply to save your choices.
+#
+#     Now open a few files from the  Files  pane and confirm that the
+#     new key combo works for you, forward and back.
+
+Task 7
+setwd("~/Desktop/BCB420")
+original_dir <- getwd()
+
+
+setwd(original_dir) 
+
+Notes
+ notation for relative paths can be used: 
+~ for the home directory, 
+. for the current directory, 
+.. for the parent of the current directory.
+
+
+To start off in your working directory right away when you start up R, instead of typing the setwd() command
+.Rprofile is a script that is executed automatically on startup and R expects to find it in the user’s home directory.
+
+Can set working directory 	
+•	libraries that you often use
+* constants that are not automatically defined
+* functions that you would like to preload.
+
+when you save and reload your Workspace habitually, you have overlapping and potentially conflicting behaviour of startup script and Workspace restore. 	•	Never save the Workspace.
+* Always work from scripts.
+* If some objects are expensive to compute, you can always save() and later load() them explicitly
+
+
+Task 8
+Okay I looked at the r profile?
+
+Journal3 and project linked
+
+
+Chapter 4
+
+No notes I think I have a good instinct as to when to try things in the console vs write them in a script and I think the previous chapters explained well when and how to use an Rnotebook or new project 
+
+
+Chapter 5 
+
+ Notes:
+just type the first three characters of the function name and use RStudio’s autocomplete mechanism to find what you need.
+If you are wondering about the parameters of a function, just hover the cursor over the function name in the script pane or the command line in the console and wait a moment: a little window with the function signature will pop up.
+
+task 9 linked journal 5
+
+Remember 
+^ starting 
+$ ending
+
+Is the apropos() command case-sensitive?
+
+* apropos(“^med”)
+* apropos(“^MED”)
+
+Yes
+
+Task 10 
+Resources on reproducibility:
+https://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example
+http://adv-r.had.co.nz/Reproducibility.html
+Notes:
+
+
+
+Chapter 6
+
+Task 11 & 12 linked in journal 6
+
+Notes:
+assignment operator <- does not return
+Arithmetic functions return result
+Keep variable names distinct 
+
+
+Chapter 7 
+Task 13 in r notebook
+Task 14
+It is assigning myvec to the previous vector of myvec concatenated with the last two scalars in my vec added together
+Task15  explored extraction from matrix in rnotebook
+
+Self evaluation: Matrixes are always indexed row first then columns then the subsequent n dimensions 
+
+Chapter 8
+
+Task 16 
+Operations in data frames have been explored linked in
+Task 17 
+rownames(plasmidData) <- plasmidData[ , 1]  
+
+
+Chapter 9
+Task 18 and 19 completed in basic setup
+
+Chapter 10
+Task 20 in basic setup task 21 subsetting practice .r
+
+Chapter 11
+Journal
+
+Chapter 12
+
+Notes A parameter is an item that appears in the function definition, an argument is the actual value that is passed into the function
+
 
 
 # week 3
@@ -77,7 +244,7 @@ quasi-likelihood methods improve accuracy and false discovery rate control, espe
 
 here are the exercises: https://github.com/bcb420-2026/Mary_Lopez/blob/main/in_class_exercises/normalization/06-exercises.Rmd
 
-here are notes on the papers:
+here are notes on the papers:  
 Impact of outdated gene annotations on pathway enrichment analysis:  
 This paper completely changed how I think about pathway enrichment results.  basically a huge amount of published work is using outdated gene annotations which can severely distort biological interpretation. The authors found that 67% of papers used tools with outdated annotations, capturing only about 26% of known biological pathways at the time.That’s honestly alarming because it means many analyses are missing the majority of relevant biology.      pathway knowledge is constantly expanding -GO and Reactome have grown massively in both size and detail so enrichment analysis is inherently time sensitive.
 
@@ -133,6 +300,7 @@ TFEC is only related to positive regulation of biological process
 # week 8
 
 Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles.   
+
 I really appreciate looking at the original pair that gsea was published in, it feels like I get to look at history and understand the technology right from the source. This paper made GSEA click for me conceptually it’s basically a way to stop focusing on individual genes and instead look at whether whole pathways are consistently shifting in expression. Instead of picking a cutoff and only analyzing “significant” genes, GSEA uses the entire ranked gene list and checks whether genes from a pathway tend to cluster at the top or bottom. The method works by walking down the ranked list and calculating an enrichment score which peaks when many genes from a pathway appear together near one end. it normalizes scores (NES) and controls false discovery rate.
 
 # week 9
