@@ -47,7 +47,7 @@ replication is more important than sequencing depth for statistical power.
 
 # week 4
 
-here is identifier mapping exercise: 
+here is identifier mapping exercise: https://github.com/bcb420-2026/Mary_Lopez/blob/main/in_class_exercises/id_mapping/06-exercises.Rmd
 
 here are notes on the papers:   
 
@@ -72,4 +72,50 @@ edgeR 4.0.
 mean–variance: variance increases with expression level and edgeR explicitly models this using dispersion parameters that capture biological variability
 edgeR uses empirical Bayes methods to “borrow strength” across genes, which is why it can still work well even with very few replicates - good because my paper has few replicates- 3 replicates per condition  
 quasi-likelihood methods improve accuracy and false discovery rate control, especially for small counts.
+
+# week5
+
+here are the exercises: https://github.com/bcb420-2026/Mary_Lopez/blob/main/in_class_exercises/normalization/06-exercises.Rmd
+
+
+#week 6 
+Home work assignment 
+Running profiler
+
+
+Copying genelist.txt into the query box at https://biit.cs.ut.ee/gprofiler/gost
+Selecting Benjamini-Hochberg FDR as the significance threshold, did not touch the user threshold
+For data sources I cleared all and selected only Go biological process and no electronic go annotation for Gene Ontology and for biological pathways I did reactome and wiki pathways 
+
+
+1. What is the top term returned in each data source?
+I looked at detailed results and  for GO:BP the top term was immune system process, for REAC the top term was immune system,  and for wikipathways the top term was TYROBP causal network in microglia
+
+2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+&
+3. How many genes from our query are found in the above genesets?
+
+
+The GO:BP pathway returned 409 genes in the query list, immune system process had 2190 genes in the gene set of which 265 were in our query 
+
+The reactome pathway had 335 genes of the query 
+The top enriched Reactome pathway was Immune System containing 2085 genes which 217 genes were in our query 
+
+There were 301 genes from our query on wikipathways,
+The top gene set contained 60 genes of which 27 were in our query 
+
+
+Yes capping the size of terms for the genes sets made the top geneset for GO:BP to T cell activation and for reac Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell. The top term for wikipathways stayed the same
+
+
+Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+
+Given the gene enrichment results the top terms in the GO:BP and REAC sources were immune related processes, the TYROBP causal network gene set reported by wikipathays signals for neuroinflamation, and other top terms in GO:BP included leukocyte activation, lymphocyte activation, T cell activation. I believe these biological processes to be consistent with the Immunoreactive ovarian cancer subtype.
+
+
+TFEC is only related to positive regulation of biological process
+
+
+
+
 
