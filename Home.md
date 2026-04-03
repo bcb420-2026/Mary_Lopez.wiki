@@ -25,7 +25,7 @@ Workflow Managers in Bioinformatics.
 In week 2 I worked through the unit 2 r basics for general course prep. Through out these notes I have written that I will attach the journal as an r notebook so you can follow along and see my progress however I currently cannot find the rmd file. I guess I did not use best practice in backing up my files. This will be a learning moment for me. I think it would have happened at some point I had the file open on my desktop and we had a few power outages in the month of January that would have caused my desktop to restart.   here I have written general notes I found important from each chapter and perhaps notes from my rnotebook.
 
 
-**Interesting **  
+**Interesting**  
 https://cran.r-project.org/web/views/MedicalImaging.html
 
 ### Chapter 2
@@ -112,7 +112,7 @@ when you save and reload your Workspace habitually, you have overlapping and pot
 * If some objects are expensive to compute, you can always save() and later load() them explicitly
 
 
-Task 8
+**Task 8**
 Okay I looked at the r profile?
 
 ~~Journal3 and project linked~~
