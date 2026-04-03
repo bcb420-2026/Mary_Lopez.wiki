@@ -154,10 +154,10 @@ Notes:
 
 ~~**Task 11 & 12** linked in journal 6~~
 
-Notes:
-assignment operator <- does not return
-Arithmetic functions return result
-Keep variable names distinct 
+Notes:   
+assignment operator <- does not return   
+Arithmetic functions return result  
+Keep variable names distinct  
 
 
 ### Chapter 7 
@@ -233,9 +233,9 @@ replication is more important than sequencing depth for statistical power.
 
 
 here are some important things I heard in class regarding the assignment:   
-You need a table of contents
-Headers and subheads, figures need captions
-Code must run
+You need a table of contents    
+Headers and subheads, figures need captions    
+Code must run     
 Hide unnecessary stuff
 
 
