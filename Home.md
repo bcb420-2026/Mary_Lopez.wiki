@@ -77,6 +77,14 @@ quasi-likelihood methods improve accuracy and false discovery rate control, espe
 
 here are the exercises: https://github.com/bcb420-2026/Mary_Lopez/blob/main/in_class_exercises/normalization/06-exercises.Rmd
 
+here are notes on the papers:
+Impact of outdated gene annotations on pathway enrichment analysis:  
+This paper completely changed how I think about pathway enrichment results.  basically a huge amount of published work is using outdated gene annotations which can severely distort biological interpretation. The authors found that 67% of papers used tools with outdated annotations, capturing only about 26% of known biological pathways at the time.That’s honestly alarming because it means many analyses are missing the majority of relevant biology.      pathway knowledge is constantly expanding -GO and Reactome have grown massively in both size and detail so enrichment analysis is inherently time sensitive.
+
+Toward a gold standard for benchmarking gene set enrichment analysis:   
+ORA focuses on a thresholded list of differentially expressed genes, while GSEA considers the full ranked gene list.    
+“competitive” vs “self-contained” null hypotheses:  actually determines whether you get very few or tons of significant pathways.     competitive methods tend to produce more biologically meaningful rankings, while self-contained methods can inflate significance, especially for large gene sets.    I really appreciated how the paper doesn’t just compare methods, it gives practical guidance, like when ORA is sufficient vs when GSEA is better.     there’s no clear “best” method for gene set enrichment, and most comparisons between methods are inconsistent or biased. it is clear that enrichment results are highly method dependent, and interpreting them requires understanding the underlying statistical assumptions.
+
 
 # week 6 
 Home work assignment 
@@ -104,15 +112,16 @@ The top enriched Reactome pathway was Immune System containing 2085 genes which 
 There were 301 genes from our query on wikipathways,
 The top gene set contained 60 genes of which 27 were in our query 
 
+4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
 Yes capping the size of terms for the genes sets made the top geneset for GO:BP to T cell activation and for reac Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell. The top term for wikipathways stayed the same
 
 
-Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
 Given the gene enrichment results the top terms in the GO:BP and REAC sources were immune related processes, the TYROBP causal network gene set reported by wikipathays signals for neuroinflamation, and other top terms in GO:BP included leukocyte activation, lymphocyte activation, T cell activation. I believe these biological processes to be consistent with the Immunoreactive ovarian cancer subtype.
 
-
+6.
 TFEC is only related to positive regulation of biological process
 
 
