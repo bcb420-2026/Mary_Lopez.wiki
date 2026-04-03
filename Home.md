@@ -78,7 +78,7 @@ quasi-likelihood methods improve accuracy and false discovery rate control, espe
 here are the exercises: https://github.com/bcb420-2026/Mary_Lopez/blob/main/in_class_exercises/normalization/06-exercises.Rmd
 
 
-#week 6 
+# week 6 
 Home work assignment 
 Running profiler
 
