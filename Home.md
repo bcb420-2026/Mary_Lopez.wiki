@@ -22,13 +22,13 @@ Workflow Managers in Bioinformatics.
  I realize bioinformatics requires designing full pipelines not just isolated scripts and chunks of code. Workflow managers solve issues I’ve already experienced like conflicts with dependencies and code failing when rerunning. the idea of data Provence is interesting because in the past I have had files that I wanted to analyze deeper: like I misplaced a file and needed to know where it might have previously been stored or I needed to know meta data on a file that I couldn't find after I moved it from one hard drive to another. I will look more into how I can track this information.
 # week 2
 
-In week 2 I worked through the unit 2 r basics for general course prep. Through out these notes I have written that I will attach the journal as an r notebook so you can follow along and see my progress however I currently cannot find the rmd file. I guess I did not use best practice in backing up my files. This will be a learning moment for me. I think it would have happened at some point I had the file open on my desktop and we had a few power outages in the month of January that would have caused my desktop to restart.
+In week 2 I worked through the unit 2 r basics for general course prep. Through out these notes I have written that I will attach the journal as an r notebook so you can follow along and see my progress however I currently cannot find the rmd file. I guess I did not use best practice in backing up my files. This will be a learning moment for me. I think it would have happened at some point I had the file open on my desktop and we had a few power outages in the month of January that would have caused my desktop to restart.   here I have written general notes I found important from each chapter and perhaps notes from my rnotebook.
 
 
-Interesting 
+**Interesting **
 https://cran.r-project.org/web/views/MedicalImaging.html
 
-Chapter 2
+### Chapter 2
 
 “Metasyntactic variables” 
 When I use notation like <Year> in instructions, you type the year, the whole year and nothing but the year (e.g the four digits 2017). You never type the angle brackets!
@@ -36,13 +36,13 @@ When I use notation like <Year> in instructions, you type the year, the whole ye
 ^haha I have wondered that before
 
 
-Task 1
-Task 2 
+**Task 1**
+**Task 2** 
 I have already installed r and r studio I just updated r studio
-Task 3
+**Task 3**
 Just installed docker learning about the tool 
 
-Task 4
+**Task 4**
 Trying a docker notebook 
 docker run -e PASSWORD=changeit --rm \
   -v /Users/marylopez/desktop/BCB420:/home/rstudio/projects \
@@ -54,8 +54,8 @@ I used  -v /Users/marylopez/desktop/BCB420:/home/rstudio/projects \ to map anyth
 
 *note to save to home/rstudio/projects instead of just home/rstudio/ which is the default
 
-Task 5
-Rnotebook linked here
+**Task 5**
+~~Rnotebook linked here~~
 
 
 Note * The function requireNamespace() is useful because it does not produce an error when a package has not been installed. It simply returns TRUE if successful or FALSE if not. Therefore one can use the following code idiom in R scripts to avoid downloading the package every time the script is called.  
@@ -64,10 +64,10 @@ Answer: This code idiom is useful in scripts, to ensure a package is installed b
 
 
 
-Chapter 3
+### Chapter 3
 
 
-Task 6 
+**Task 6 **
 Basic setup project 
 
 use the left and right arrow keys to edit the expression and enter the correct parentheses ??
@@ -84,7 +84,7 @@ Open Tools > Modify Keyboard Shortcuts...
      new key combo works for you, forward and back.
 
 
-Task 7
+**Task 7**
 setwd("~/Desktop/BCB420")
 original_dir <- getwd()
 
@@ -97,6 +97,7 @@ Notes
 . for the current directory, 
 .. for the parent of the current directory.
 
+and don't forget to use quotation marks
 
 To start off in your working directory right away when you start up R, instead of typing the setwd() command
 .Rprofile is a script that is executed automatically on startup and R expects to find it in the user’s home directory.
@@ -117,18 +118,18 @@ Okay I looked at the r profile?
 ~~Journal3 and project linked~~
 
 
-Chapter 4
+### Chapter 4
 
 No notes I think I have a good instinct as to when to try things in the console vs write them in a script and I think the previous chapters explained well when and how to use an Rnotebook or new project 
 
 
-Chapter 5 
+### Chapter 5 
 
  Notes:
 just type the first three characters of the function name and use RStudio’s autocomplete mechanism to find what you need.
 If you are wondering about the parameters of a function, just hover the cursor over the function name in the script pane or the command line in the console and wait a moment: a little window with the function signature will pop up.
 
-task 9 ~~linked journal 5~~
+**task 9** ~~linked journal 5~~
 
 Remember 
 ^ starting 
@@ -141,7 +142,7 @@ Is the apropos() command case-sensitive?
 
 Yes
 
-Task 10 
+**Task 10** 
 Resources on reproducibility:
 https://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example
 http://adv-r.had.co.nz/Reproducibility.html
@@ -149,9 +150,9 @@ Notes:
 
 
 
-Chapter 6
+### Chapter 6
 
-Task 11 & 12 linked in journal 6
+~~**Task 11 & 12** linked in journal 6~~
 
 Notes:
 assignment operator <- does not return
@@ -159,36 +160,36 @@ Arithmetic functions return result
 Keep variable names distinct 
 
 
-Chapter 7 
-Task 13 in r notebook
-Task 14
+### Chapter 7 
+~~**Task 13** in r notebook~~
+**Task 14**
 It is assigning myvec to the previous vector of myvec concatenated with the last two scalars in my vec added together
 Task15  explored extraction from matrix in rnotebook
 
 Self evaluation: Matrixes are always indexed row first then columns then the subsequent n dimensions 
 
-Chapter 8
+### Chapter 8
 
-Task 16 
-Operations in data frames have been explored linked in
-Task 17 
+**Task 16 **
+Operations in data frames have been explored ~~link~~
+**Task 17** 
 rownames(plasmidData) <- plasmidData[ , 1]  
 
 
-Chapter 9
+### Chapter 9
 Task 18 and 19 completed in basic setup
 
-Chapter 10
+### Chapter 10
 Task 20 in basic setup task 21 subsetting practice .r
 
-Chapter 11
+### Chapter 11
 Journal
 
-Chapter 12
+### Chapter 12
 
 Notes A parameter is an item that appears in the function definition, an argument is the actual value that is passed into the function
 
-
+at this point the unit focuses on control structures of r, r functions, and r plots. this is crucial for the test and I wish I spent less time on the earlier chapters and more time on these chapters. at this point the tasks are more just reading and running the code in the notebooks , the answers are published in the book down. at this point I am focused more on learning the content than documenting my experience so the notes at these parts are sparse. I will definitely have much practice with writing functions and r plots on this assignment and throughout the course.
 
 # week 3
 I am finding it hard to document my progress as I am learning so much so fast   
