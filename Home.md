@@ -74,14 +74,14 @@ use the left and right arrow keys to edit the expression and enter the correct p
 
 
 Open Tools > Modify Keyboard Shortcuts...
-#     Type  tab  into the Filter box.
-#     Find "Open Next Tab" and "Open Previous Tab".
-#     Click on the current key combination to edit it.
-#     Press the same keycode that works for Chrome on your computer.
-#     Click apply to save your choices.
-#
-#     Now open a few files from the  Files  pane and confirm that the
-#     new key combo works for you, forward and back.
+     Type  tab  into the Filter box.
+     Find "Open Next Tab" and "Open Previous Tab".
+     Click on the current key combination to edit it.
+     Press the same keycode that works for Chrome on your computer.
+     Click apply to save your choices.
+
+     Now open a few files from the  Files  pane and confirm that the
+     new key combo works for you, forward and back.
 
 Task 7
 setwd("~/Desktop/BCB420")
