@@ -83,6 +83,7 @@ Open Tools > Modify Keyboard Shortcuts...
      Now open a few files from the  Files  pane and confirm that the
      new key combo works for you, forward and back.
 
+
 Task 7
 setwd("~/Desktop/BCB420")
 original_dir <- getwd()
@@ -113,7 +114,7 @@ when you save and reload your Workspace habitually, you have overlapping and pot
 Task 8
 Okay I looked at the r profile?
 
-Journal3 and project linked
+~~Journal3 and project linked~~
 
 
 Chapter 4
@@ -127,7 +128,7 @@ Chapter 5
 just type the first three characters of the function name and use RStudio’s autocomplete mechanism to find what you need.
 If you are wondering about the parameters of a function, just hover the cursor over the function name in the script pane or the command line in the console and wait a moment: a little window with the function signature will pop up.
 
-task 9 linked journal 5
+task 9 ~~linked journal 5~~
 
 Remember 
 ^ starting 
