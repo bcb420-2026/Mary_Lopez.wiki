@@ -67,7 +67,7 @@ Answer: This code idiom is useful in scripts, to ensure a package is installed b
 ### Chapter 3
 
 
-**Task 6 **
+**Task 6 **  
 Basic setup project 
 
 use the left and right arrow keys to edit the expression and enter the correct parentheses ??
@@ -142,7 +142,7 @@ Is the apropos() command case-sensitive?
 
 Yes
 
-**Task 10** 
+**Task 10**  
 Resources on reproducibility:
 https://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example
 http://adv-r.had.co.nz/Reproducibility.html
