@@ -51,6 +51,30 @@ Technical replicates were collapsed into biological samples.
 Lowly expressed genes were filtered by retaining genes with counts per million (CPM) greater than 1 in at least 3 samples
 
 
+I first tried with cluster profiler but I ran into many errors trying to install it , it managed to install on the docker image however it took very very long and returned a lot of code, I feared it wouldn’t run properly or there would be some type of error compiling it for the assignment 
+
+Here are the errors I faced 
+library(clusterProfiler) Error: package or namespace load failed for ‘clusterProfiler’ in loadNamespace(j <- i[[1L]], c(lib.loc, .libPaths()), versionCheck = vI[[j]]): there is no package called ‘ggrepel’
+
+install.packages("ggrepel") Installing package into ‘/Users/marylopez/Library/R/x86_64/4.4/library’ (as ‘lib’ is unspecified) Warning in install.packages : package ‘ggrepel’ is not available for this version of R A version of this package for your version of R might be available elsewhere, see the ideas at https://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages
+
+> BiocManager::install("ggrepel") The downloaded binary packages are in /var/folders/tb/j1d7qp_90yd36p_m33159r8h0000gn/T//RtmpcnGMwi/downloaded_packages > BiocManager::install("clusterProfiler") The downloaded binary packages are in /var/folders/tb/j1d7qp_90yd36p_m33159r8h0000gn/T//RtmpcnGMwi/downloaded_packages > library(clusterProfiler) Error: package or namespace load failed for ‘clusterProfiler’ in loadNamespace(j <- i[[1L]], c(lib.loc, .libPaths()), versionCheck = vI[[j]]): there is no package called ‘ggrepel’ >
+
+Warning in install.packages :
+  package ‘ggrepel’ is not available for this version of R
+
+A version of this package for your version of R might be available elsewhere,
+see the ideas at
+https://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages
+
+
+BiocManager::install("ggrepel")
+BiocManager::install("clusterProfiler")
+library(clusterProfiler)
+library(org.Hs.eg.db)
+
+
+
 I had a problem saving ora plot to figures from docker r studio I checked my working directory and ultimately decided to just use the print function instead of knitting it in the notebook however I consulted with ai
 I did a test plot 
 ggplot(mtcars, aes(x = wt, y = mpg)) + geom_point()
